@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan 9</title>
+    <style>
+        ul{
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            width: 200px;
+            background-color: rgb(174, 188, 188);
+            border: 1px dashed black;
+        }
+        li{
+           border-bottom: 1px solid #555555;
+           text-align: center;
+        }
+        li a{
+            display: block;
+            color: black;
+            padding: 8px 16px;
+            text-decoration: none;
+        }
+        li a:hover{
+            background-color: aqua;
+            color: blueviolet;
+        }
+        li a.active{
+            background-color: rgb(246, 13, 13);
+            color: white;
+        }
+        li:last-child{
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a class="active" href ="home.html">Home</a></li>
+            <li><a href ="news.html">News</a></li>
+            <li><a href ="contact.html">Contact</a></li>
+            <li><a href ="about.html">About</a></li>
+        </ul>
+    </nav>
+</body>
+</html>
